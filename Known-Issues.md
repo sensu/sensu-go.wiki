@@ -1,4 +1,4 @@
-## 2.0.0-beta.1-1
+## 2.0.0-beta.1
 
 * **Silencing is not working without an explicitly built-in filter**
   * https://github.com/sensu/sensu-go/issues/1449
